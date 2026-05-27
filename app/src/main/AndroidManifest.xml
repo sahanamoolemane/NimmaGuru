@@ -17,7 +17,7 @@
 
         <meta-data
             android:name="com.google.ai.api_key"
-            android:value="AIzaSyB03BAmKTnNTjuGXFoW5Mc1ko2nf3i7GZM" />
+            android:value="" />
 
         <activity
             android:name=".MainActivity"
